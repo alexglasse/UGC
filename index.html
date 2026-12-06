@@ -196,8 +196,9 @@ nav ul a:hover{color:var(--pink)}
 .feat h2{margin-bottom:clamp(36px,4vw,56px)}
 .row{display:flex;flex-wrap:wrap;justify-content:center;row-gap:40px;max-width:980px;margin-inline:auto;gap:clamp(14px,2vw,28px);text-align:center}
 .fp{text-decoration:none;display:block;position:relative;padding-top:30px}
-.badge{position:absolute;top:0;left:50%;transform:translateX(-50%);width:60px;height:60px;font-size:20px!important;border-radius:50%;background:var(--navy);color:#fff;border:2px solid var(--ink);display:grid;place-items:center;overflow:hidden;font-family:Anton,Impact,sans-serif;font-size:22px;line-height:1;z-index:3}
+.badge{position:absolute;top:0;left:50%;transform:translateX(-50%);width:60px;height:60px;font-size:20px!important;border-radius:50%;background:var(--navy);color:#fff;border:2px solid #0d1b2a;display:grid;place-items:center;overflow:hidden;font-family:Anton,Impact,sans-serif;font-size:22px;line-height:1;z-index:3}
 .badge img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;border-radius:50%;background:#fff}
+.badge.nb{border:0}
 .fp:nth-child(2n) .badge{background:var(--pink)}
 .frame{border-radius:26px;padding:7px;background:light-dark(#fff,#1d2740);box-shadow:0 14px 28px -18px rgba(13,27,42,.6),0 0 0 1px var(--line);transition:transform .25s ease}
 .frame .scr{aspect-ratio:9/16;height:auto;border-radius:20px;padding:0}
@@ -400,17 +401,17 @@ for(const el of document.querySelectorAll("img[data-th]")){const s=TH[el.dataset
 const feat=[
  {b:"Robinhood",lg:"Logos/Robinhood.logo.png",k:"R",t:"5% ISA bonus",f:"Explainer",id:"qFKdss0T6mo",u:"https://www.youtube.com/shorts/qFKdss0T6mo"},
  {b:"eToro",lg:"Logos/Etoro.logo.webp",k:"eT",t:"Investing routine",f:"Day in the life",id:"7d75AyAYj7k",u:"https://www.youtube.com/shorts/7d75AyAYj7k"},
- {b:"Grok",lg:"Logos/grokbot.logo.webp",dk:1,k:"G",t:"AI food shop",f:"Experiment",id:"_bAiiNKZZcc",u:"https://www.youtube.com/shorts/_bAiiNKZZcc"},
+ {b:"Grok",lg:"Logos/grokbot.logo.webp",nb:1,st:"transform:scale(1.17);background:#0d1b2a",k:"G",t:"AI food shop",f:"Experiment",id:"_bAiiNKZZcc",u:"https://www.youtube.com/shorts/_bAiiNKZZcc"},
  {b:"Bitcoin Collective",lg:"Logos/bitcoin_collective_logo.jpeg",k:"BC",t:"Member discounts",f:"Promo",id:"AOFt3gSNZGU",u:"https://www.youtube.com/shorts/AOFt3gSNZGU"},
- {b:"Neilson",lg:"Logos/Neilson.logo.png",pd:1,k:"N",t:"Skiing on a budget",f:"Travel review",id:"4LE6XmI70MU",u:"https://www.youtube.com/shorts/4LE6XmI70MU"},
- {b:"Bitcoin Amsterdam",lg:"Logos/Bitcoinconference.logo.png",k:"BA",t:"Conference coverage",f:"Event",soon:1},
- {b:"Trading 212",lg:"Logos/Tradgin212.logo.png",k:"212",t:"Investing app",f:"App demo",soon:1},
+ {b:"Neilson",lg:"Logos/Neilson.logo.png",st:"padding:8px 9px 10px",k:"N",t:"Skiing on a budget",f:"Travel review",id:"4LE6XmI70MU",u:"https://www.youtube.com/shorts/4LE6XmI70MU"},
+ {b:"Bitcoin Amsterdam",st:"transform:scale(1.22)",lg:"Logos/Bitcoinconference.logo.png",k:"BA",t:"Conference coverage",f:"Event",soon:1},
+ {b:"Trading 212",st:"padding:5px",lg:"Logos/Tradgin212.logo.png",k:"212",t:"Investing app",f:"App demo",soon:1},
  {b:"Krak",lg:"Logos/Krak.logo.png",k:"K",t:"Salary cashback",f:"Explainer",soon:1}
 ];
 window.nextLogo=el=>{const ex=["png","jpg","jpeg","webp","svg"];const i=+el.dataset.x+1;if(i>=ex.length){el.remove();return}el.dataset.x=i;el.src=el.src.replace(/\.[a-z]+$/,"."+ex[i])};
 const fcard=v=>{
  const slug=v.b.toLowerCase().replace(/[^a-z0-9]+/g,"-");
- const inner=`<span class="badge" aria-hidden="true">${esc(v.k)}${v.lg?`<img src="${esc(v.lg)}" alt=""${v.dk?' style="background:#0d1b2a"':v.pd?' style="padding:9px"':""} onerror="if(this.dataset.f){this.remove()}else{this.dataset.f=1;this.src=this.src.replace('Etoro.logo.webp','Etoro.logo.jpg').replace('Neilson.logo.png','Neilson.logo.webp')}">`:""}</span><div class="frame"><div class="scr">${v.soon?`<span class="soon"><i>${esc(v.b)}</i>Video coming soon</span>`:img(v.id)+'<span class="play"></span>'}</div></div><b>${esc(v.b)}</b><strong>${esc(v.t)}</strong><span class="f">${esc(v.f)}</span>`;
+ const inner=`<span class="badge${v.nb?" nb":""}" aria-hidden="true">${esc(v.k)}${v.lg?`<img src="${esc(v.lg)}" alt=""${v.st?` style="${v.st}"`:""} onerror="if(this.dataset.f){this.remove()}else{this.dataset.f=1;this.src=this.src.replace('Etoro.logo.webp','Etoro.logo.jpg').replace('Neilson.logo.png','Neilson.logo.webp')}">`:""}</span><div class="frame"><div class="scr">${v.soon?`<span class="soon"><i>${esc(v.b)}</i>Video coming soon</span>`:img(v.id)+'<span class="play"></span>'}</div></div><b>${esc(v.b)}</b><strong>${esc(v.t)}</strong><span class="f">${esc(v.f)}</span>`;
  return v.u?`<a class="fp" href="${esc(v.u)}" aria-label="${esc(v.b+": "+v.t)}">${inner}</a>`:`<div class="fp">${inner}</div>`;
 };
 document.getElementById("frow").innerHTML=feat.map(fcard).join("");
