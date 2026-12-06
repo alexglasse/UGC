@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alex Glasse UGC</title>
+<meta name="description" content="Alex Glasse: UK creator making ad-ready short-form video for fintech, banking and money apps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a creator's shop window, confident and plain-spoken
+   IDEA a phone feed of finished ads, the way a brand would see them in Ads Manager
+   PICTURE three tilted phone screens showing real hooks from past finance work
+   COLOUR white ground, deep navy ink and bands, IDI pink as the one sharp accent
+   TYPE Anton display (IDI brand) + Inter text
+   LAYOUT laptop: title left, phones right; phone: title, phones, buttons, then stacked sections */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1220);--ink:light-dark(#0d1b2a,#f2f4f8);--soft:light-dark(#4a5568,#a9b3c4);--navy:#0d1b2a;--pink:#ff2e88;--card:light-dark(#f4f6fa,#141d2e);--line:light-dark(#e3e7ee,#24304a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;line-height:1.05;letter-spacing:.005em;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.4vw,48px)}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(40px,5vw,80px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink);white-space:nowrap}
+.btn.pri{background:var(--pink);border-color:var(--pink);color:#fff}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.lede{font-size:17px;color:var(--soft);max-width:60ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:12px max(5vw,16px)}
+.logo{font-family:Anton,Impact,sans-serif;font-size:22px;text-decoration:none}
+.logo b{color:var(--pink);font-weight:400}
+nav ul{display:flex;gap:18px;list-style:none;margin:0 0 0 auto;padding:0;flex-wrap:wrap}
+nav ul a{text-decoration:none;font-weight:500;font-size:15px;padding:8px 0;display:inline-block}
+nav ul a:hover{color:var(--pink)}
+@media(max-width:600px){nav ul{margin:0;gap:14px}nav .wrap{gap:6px}}
+</style>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#top">ALEX GLASSE <b>UGC</b></a>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#why">Why me</a></li>
+      <li><a href="#packages">Packages</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(44px,6.4vw,84px)}
+.hero h1 span{display:block;color:var(--pink)}
+.hero .lede{margin:20px 0 26px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:34px;padding-top:22px;border-top:2px solid var(--ink)}
+.stats b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(26px,3vw,36px);line-height:1}
+.stats span{font-size:13px;color:var(--soft)}
+.phones{position:relative;height:clamp(420px,46vw,560px)}
+.ph{position:absolute;width:clamp(150px,16vw,210px);aspect-ratio:9/19;border-radius:28px;background:#0a0f1a;padding:8px;box-shadow:0 18px 30px -18px rgba(13,27,42,.55);text-decoration:none;transition:transform .35s ease}
+.ph:hover{transform:translateY(-8px) rotate(var(--r))!important}
+.scr{position:relative;height:100%;border-radius:21px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:16px 14px;color:#fff}
+.scr::before{content:"";position:absolute;top:9px;left:50%;width:34%;height:6px;border-radius:9px;background:#0a0f1a;transform:translateX(-50%)}
+.hook{font-family:Anton,Impact,sans-serif;font-size:clamp(15px,1.55vw,20px);line-height:1.08;background:#fff;color:#0d1b2a;padding:6px 8px;box-decoration-break:clone;-webkit-box-decoration-break:clone;display:inline}
+.chip{align-self:flex-start;font-size:12px;font-weight:600;background:rgba(255,255,255,.18);padding:3px 9px;border-radius:99px;margin-bottom:10px}
+.play{position:absolute;top:42%;left:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:rgba(255,255,255,.92)}
+.play::after{content:"";position:absolute;left:21px;top:16px;border-left:17px solid var(--pink);border-top:11px solid transparent;border-bottom:11px solid transparent}
+.p1{left:2%;top:12%;--r:-7deg;transform:rotate(-7deg)}
+.p2{left:34%;top:0;--r:2deg;transform:rotate(2deg);z-index:2}
+.p3{left:64%;top:16%;--r:8deg;transform:rotate(8deg)}
+.g1{background:linear-gradient(160deg,#2b2f8f,#ff2e88)}
+.g2{background:linear-gradient(170deg,#0f3b57,#1fa3a0)}
+.g3{background:linear-gradient(165deg,#3a1458,#ff7a59)}
+.g4{background:linear-gradient(160deg,#10233d,#3c6fd1)}
+.g5{background:linear-gradient(170deg,#1e1e1e,#5b6b7d)}
+.g6{background:linear-gradient(165deg,#0f3d2e,#3fb57a)}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.phones{order:2;height:clamp(360px,90vw,480px);max-width:560px;width:100%;margin-inline:auto}.hero .txt{display:contents}.hero .intro{order:1}.hero .act{order:3}.ph{width:clamp(130px,30vw,190px)}}
+@media(max-width:600px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div class="txt">
+      <div class="intro">
+        <h1>Money explained simply. <span>Video that sells.</span></h1>
+        <p class="lede">I'm Alex, a UK creator making ad-ready short-form video for fintech, banking and money apps. I run a personal finance channel, so I know how to make a money product feel easy without overclaiming.</p>
+      </div>
+      <div class="act">
+        <div class="ctas">
+          <a class="btn pri" href="#contact">Get in touch</a>
+          <a class="btn" href="#work">See my work</a>
+        </div>
+        <div class="stats">
+          <div><b>200+</b><span>YouTube videos</span></div>
+          <div><b>6.8k</b><span>YouTube subs</span></div>
+          <div><b>6.8k</b><span>Instagram</span></div>
+          <div><b>UK</b><span>Based, UK voice</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="phones" aria-label="Examples of past brand videos">
+      <a class="ph p1" href="https://www.youtube.com/shorts/Q8VdI9E6MhY"><div class="scr g2"><span class="play"></span><span class="chip">Plum</span><p><span class="hook">3 things to be better with money today</span></p></div></a>
+      <a class="ph p2" href="https://www.youtube.com/shorts/oCBwqKL9fLc"><div class="scr g1"><span class="play"></span><span class="chip">Plum</span><p><span class="hook">The app that saves the second your salary lands</span></p></div></a>
+      <a class="ph p3" href="https://www.youtube.com/shorts/7d75AyAYj7k"><div class="scr g4"><span class="play"></span><span class="chip">eToro</span><p><span class="hook">How I manage my investments</span></p></div></a>
+    </div>
+  </div>
+</header>
+
+<style>
+.brands{background:var(--navy);color:#fff;padding-block:22px}
+.brands .wrap{display:flex;align-items:center;gap:clamp(18px,4vw,48px);flex-wrap:wrap}
+.brands p{font-size:14px;color:#a9b3c4}
+.brands ul{display:flex;gap:clamp(18px,4vw,48px);list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.brands li{font-family:Anton,Impact,sans-serif;font-size:clamp(22px,2.6vw,30px);letter-spacing:.02em}
+</style>
+<section class="band brands" aria-label="Brands worked with">
+  <div class="wrap">
+    <p>Brands I've made content for</p>
+    <ul><li>Plum</li><li>eToro</li><li>Trading 212</li><li>Wombat <small style="font-family:Inter,sans-serif;font-size:13px;color:#a9b3c4">(now Quilter)</small></li><li>Domli</li><li>Tangem</li></ul>
+  </div>
+</section>
+
+<style>
+.sub{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin:44px 0 18px}
+.sub h3{font-size:clamp(24px,2.6vw,30px)}
+.sub p{color:var(--soft);font-size:15px}
+.feed{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,24px);max-width:820px}
+.vc{text-decoration:none;display:block}
+.vc .scr{aspect-ratio:9/16;height:auto;border-radius:18px;padding:16px}
+.vc .scr::before{display:none}
+.vc .hook{font-size:clamp(16px,1.7vw,21px)}
+.vc h4{margin:12px 0 2px;font-size:16px;font-weight:600;line-height:1.3}
+.vc small{color:var(--soft);font-size:14px}
+.vc:hover h4{color:var(--pink)}
+.long{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,24px)}
+.long .scr{aspect-ratio:16/9;border-radius:16px;padding:16px}
+.long .play{top:46%}
+@media(max-width:900px){.long{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.feed{grid-template-columns:repeat(2,minmax(0,1fr))}.long{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="work">
+  <div class="wrap">
+    <h2>Recent work</h2>
+    <p class="lede" style="margin-top:12px">Tap any video to watch it. Short-form first, because that's what most brands run as ads.</p>
+    <div class="sub"><h3>Short-form ads</h3><p>Vertical, 15 to 60 seconds</p></div>
+    <div class="feed" id="feed"></div>
+    <div class="sub"><h3>Long-form reviews and walkthroughs</h3><p>YouTube integrations, 8 to 20 minutes</p></div>
+    <div class="long" id="long"></div>
+  </div>
+</section>
+
+<style>
+.fmt{background:var(--card)}
+.fmt .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,20px);margin-top:28px}
+.fmt article{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:22px}
+.fmt h3{font-size:24px;margin-bottom:8px}
+.fmt p{color:var(--soft);font-size:15px}
+.ico{width:44px;height:44px;border-radius:12px;background:var(--pink);margin-bottom:14px;display:grid;place-items:center}
+.ico svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:900px){.fmt .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.fmt .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band fmt" id="formats">
+  <div class="wrap">
+    <h2>What I make</h2>
+    <div class="grid" id="fmts"></div>
+  </div>
+</section>
+
+<style>
+.why .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.why ol{list-style:none;margin:0;padding:0;display:grid;gap:22px}
+.why li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:start}
+.why li b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:40px;line-height:.9;color:var(--pink);width:1.1em}
+.why h3{font-size:22px;margin-bottom:4px}
+.why li p{color:var(--soft)}
+.note{margin-top:26px;padding:20px 22px;border-radius:18px;background:var(--navy);color:#fff}
+.note h3{color:#fff;font-size:22px;margin-bottom:6px}
+.note p{color:#c9d1de;font-size:15px}
+@media(max-width:900px){.why .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band why" id="why">
+  <div class="wrap">
+    <div>
+      <h2>Why brands work with me</h2>
+      <p class="lede" style="margin-top:14px">Most UGC creators can hold a phone. Fewer can explain an ISA, a savings pot or a cashback card in 30 seconds without it sounding like an ad.</p>
+      <div class="note">
+        <h3>Compliance-aware by default</h3>
+        <p>Finance content can be a financial promotion. I work from scripts your compliance team has signed off, I don't ad-lib rates or returns, and paid content is always labelled.</p>
+      </div>
+    </div>
+    <ol>
+      <li><b>1</b><div><h3>I live in this niche</h3><p>Invest, Don't Impress is my personal finance channel for everyday UK adults. Money content is what I make every week.</p></div></li>
+      <li><b>2</b><div><h3>Plain English, no jargon</h3><p>I lead with the everyday benefit. Viewers get it fast, which is what makes an ad convert.</p></div></li>
+      <li><b>3</b><div><h3>Ad-ready files</h3><p>Hook variations, captions, clean audio and raw footage on request. Built to drop straight into Meta, TikTok or YouTube.</p></div></li>
+      <li><b>4</b><div><h3>Easy to work with</h3><p>Clear quotes, agreed usage terms, one round of revisions included, and I deliver when I say I will.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.pk{background:var(--card)}
+.pk .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,20px);margin-top:28px}
+.pk article{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column}
+.pk article.hot{border:2px solid var(--pink)}
+.pk h3{font-size:26px}
+.price{font-family:Anton,Impact,sans-serif;font-size:44px;line-height:1;margin:12px 0 4px;white-space:nowrap}
+.price small{font-family:Inter,sans-serif;font-size:14px;color:var(--soft);font-weight:500}
+.pk ul{margin:14px 0 0;padding:0 0 0 18px;color:var(--soft);font-size:15px;display:grid;gap:6px}
+.tag{align-self:flex-start;background:var(--pink);color:#fff;font-size:12px;font-weight:600;padding:3px 10px;border-radius:99px;margin-bottom:10px}
+.addons{margin-top:24px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.addons div{border-top:2px solid var(--ink);padding-top:10px;font-size:15px}
+.addons b{display:block}
+.addons span{color:var(--soft);font-size:14px}
+@media(max-width:900px){.pk .grid{grid-template-columns:minmax(0,1fr)}.addons{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band pk" id="packages">
+  <div class="wrap">
+    <h2>Packages</h2>
+    <p class="lede" style="margin-top:12px">Every quote spells out deliverables, revisions, where the video runs and for how long. No surprises.</p>
+    <div class="grid" id="pks"></div>
+    <div class="addons" id="adds"></div>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,2vw,24px);margin-top:28px;counter-reset:s}
+.steps div{border-top:4px solid var(--pink);padding-top:14px}
+.steps h3{font-size:22px;margin-bottom:6px}
+.steps p{color:var(--soft);font-size:15px}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="process">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <div class="steps">
+      <div><h3>Brief</h3><p>Send the product, the audience and the goal. A 15-minute call if it helps.</p></div>
+      <div><h3>Concepts</h3><p>I come back with hooks and a script outline. Your compliance team signs off the final script.</p></div>
+      <div><h3>Film and edit</h3><p>Shot in 4K with clean audio, edited for the platform, captions included.</p></div>
+      <div><h3>Deliver</h3><p>Files by the agreed date, one round of revisions, usage terms in writing.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.cta{background:var(--navy);color:#fff}
+.cta .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.cta h2{font-size:clamp(38px,5.4vw,68px)}
+.cta h2 span{color:var(--pink)}
+.cta .lede{color:#c9d1de;margin-top:14px}
+.links{display:grid;gap:10px}
+.links a,.links div{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:56px;padding:0 18px;border-radius:14px;background:rgba(255,255,255,.08);text-decoration:none;font-weight:500}
+.links a:hover{background:rgba(255,255,255,.14)}
+.links span{color:#a9b3c4;font-size:14px;overflow-wrap:anywhere;text-align:right}
+.links .mail{background:var(--pink)}
+.links .mail span{color:#fff}
+footer{background:var(--navy);color:#a9b3c4;font-size:14px;border-top:1px solid #24304a;padding:20px max(5vw,16px)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:900px){.cta .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band cta" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Need finance video that <span>actually converts?</span></h2>
+      <p class="lede">Tell me about your product and I'll send two or three concept ideas within a couple of days. Agencies welcome too.</p>
+    </div>
+    <div class="links">
+      <div class="mail" id="mail">Email <span id="mailtxt">Add your email address</span></div>
+      <a href="https://www.youtube.com/@AlexGlasse">YouTube <span>@AlexGlasse</span></a>
+      <a href="https://alexglasse.substack.com">Newsletter <span>alexglasse.substack.com</span></a>
+    </div>
+  </div>
+</section>
+<style>
+dialog.player{border:0;padding:0;background:transparent;max-width:min(92vw,1000px);width:100%;overflow:visible}
+dialog.player::backdrop{background:rgba(5,10,20,.82)}
+.pbox{position:relative;margin-inline:auto;background:#000;border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.pbox.v{width:min(92vw,calc(82svh*9/16),420px);aspect-ratio:9/16}
+.pbox.h{width:100%;aspect-ratio:16/9}
+.pbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.pbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:12px auto 0;max-width:100%;color:#fff;font-size:14px}
+.pbar a{color:#c9d1de}
+.pclose{min-height:44px;min-width:44px;padding:0 16px;border-radius:99px;border:0;background:var(--pink);color:#fff;font:600 15px Inter,sans-serif;cursor:pointer}
+.pclose:focus-visible{outline:3px solid #fff;outline-offset:3px}
+</style>
+<dialog class="player" id="player" aria-label="Video player">
+  <div class="pbox" id="pbox"></div>
+  <div class="pbar"><a id="plink" href="#">Watch on YouTube</a><button class="pclose" id="pclose" type="button">Close</button></div>
+</dialog>
+
+<footer><div class="wrap"><span>Alex Glasse · UGC and brand content · UK</span><span>Invest, Don't Impress</span></div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const shorts=[
+ {b:"Plum",g:"g1",hook:"The app that saves the second your salary lands",t:"Automated savings walkthrough",f:"App demo",u:"https://www.youtube.com/shorts/oCBwqKL9fLc"},
+ {b:"Plum",g:"g2",hook:"3 things to be better with money today",t:"Money tips with product tie-in",f:"Talking head",u:"https://www.youtube.com/shorts/Q8VdI9E6MhY"},
+ {b:"eToro",g:"g4",hook:"How I manage my investments",t:"Personal routine, app in use",f:"Day-in-the-life",u:"https://www.youtube.com/shorts/7d75AyAYj7k"}
+];
+const longs=[
+ {b:"Plum",g:"g6",hook:"Best Cash LISA? The truth about Plum's Lifetime ISA",t:"Lifetime ISA review",f:"YouTube integration",u:"https://www.youtube.com/watch?v=5X_JlFkJLyw"},
+ {b:"Wombat",g:"g2",hook:"Wombat Invest app review",t:"Investing app review",f:"Sponsored review",u:"https://www.youtube.com/watch?v=yktpXz0fojA"},
+ {b:"Domli",g:"g3",hook:"The best standing desk that won't break the bank",t:"Desk build and review, 101K views",f:"Product review",u:"https://www.youtube.com/watch?v=Lg0gmmO6IJs"},
+ {b:"eToro",g:"g4",hook:"Full eToro walkthrough",t:"Step-by-step platform walkthrough",f:"YouTube integration",u:"https://www.youtube.com/watch?v=d-rzzPXNsOk"},
+ {b:"eToro",g:"g1",hook:"How much should you have saved at every age?",t:"Savings benchmarks explainer",f:"YouTube integration",u:"https://www.youtube.com/watch?v=YxwN4VoDbdg"},
+ {b:"Tangem",g:"g5",hook:"The easiest cold storage?",t:"Hardware wallet review",f:"YouTube review",u:"https://www.youtube.com/watch?v=8eS9Se0EXOI"}
+];
+const card=v=>`<a class="vc" href="${esc(v.u)}"><div class="scr ${v.g}"><span class="play"></span><span class="chip">${esc(v.b)}</span><p><span class="hook">${esc(v.hook)}</span></p></div><h4>${esc(v.t)}</h4><small>${esc(v.b)} · ${esc(v.f)}</small></a>`;
+document.getElementById("feed").innerHTML=shorts.map(card).join("");
+document.getElementById("long").innerHTML=longs.map(card).join("");
+
+const ic={
+ phone:'<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/>',
+ face:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>',
+ list:'<path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h.01M4 12h.01M4 18h.01"/>',
+ swap:'<path d="M4 8h13l-3-3M20 16H7l3 3"/>',
+ star:'<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>',
+ cam:'<rect x="3" y="7" width="13" height="11" rx="2"/><path d="M16 11l5-3v9l-5-3"/>'
+};
+const fmts=[
+ ["phone","App walkthroughs","Screen recordings and hands-on demos that show how simple sign-up and first use really are."],
+ ["face","Talking-head reviews","Straight to camera, honest and clear. The format that builds trust for money products."],
+ ["list","Tips with a product","Useful money advice first, your product as the natural next step."],
+ ["swap","Problem to solution","Open on the everyday money pain, land on how your app fixes it."],
+ ["star","First-time setup","Me trying it for the first time, start to finish, so viewers see there's nothing to fear."],
+ ["cam","Hooks and cut-downs","Multiple opening hooks and 15, 30 and 60 second versions for testing."]
+];
+document.getElementById("fmts").innerHTML=fmts.map(f=>`<article><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">${ic[f[0]]}</svg></div><h3>${esc(f[1])}</h3><p>${esc(f[2])}</p></article>`).join("");
+
+const pks=[
+ {n:"Single video",p:"£300",x:"",l:["One 15 to 60 second video","One round of revisions","3 months organic use on your channels","Captions included"]},
+ {n:"Three-video pack",p:"£750",x:"Best for ad testing",l:["Three different concepts","Two extra hooks per video","3 months organic use","Ideal for ad testing"]},
+ {n:"Five-video pack",p:"£1,150",x:"",l:["Five concepts across formats","Hook variations included","3 months organic use","Priority turnaround"]}
+];
+document.getElementById("pks").innerHTML=pks.map(k=>`<article class="${k.x?"hot":""}">${k.x?`<span class="tag">${esc(k.x)}</span>`:""}<h3>${esc(k.n)}</h3><div class="price">${esc(k.p)} <small>from</small></div><ul>${k.l.map(i=>`<li>${esc(i)}</li>`).join("")}</ul></article>`).join("");
+
+const adds=[
+ ["Paid ads usage","From 20% of base per 30 days"],
+ ["Whitelisting / Spark Ads","From 30% of base per 30 days"],
+ ["Raw footage","+50% of project"],
+ ["Posting on my channels","Quoted separately"]
+];
+document.getElementById("adds").innerHTML=adds.map(a=>`<div><b>${esc(a[0])}</b><span>${esc(a[1])}</span></div>`).join("");
+
+/* In-page player. Only switches on when the page is the top-level site (e.g. GitHub Pages).
+   Inside a framed preview, where embeds are blocked, cards keep opening YouTube. */
+const dlg=document.getElementById("player"),box=document.getElementById("pbox"),plink=document.getElementById("plink");
+const ytId=u=>{const m=String(u).match(/(?:shorts\/|[?&]v=|youtu\.be\/)([\w-]{11})/);return m?m[1]:null};
+let topLevel=false;try{topLevel=window.self===window.top}catch(e){topLevel=false}
+const close=()=>{box.innerHTML="";if(dlg.open)dlg.close()};
+if(topLevel&&typeof dlg.showModal==="function"){
+  document.addEventListener("click",e=>{
+    const a=e.target.closest("a[href]");if(!a)return;
+    const id=ytId(a.href);if(!id)return;
+    e.preventDefault();
+    const vertical=/shorts\//.test(a.href);
+    box.className="pbox "+(vertical?"v":"h");
+    box.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1&modestbranding=1" title="Video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+    plink.href=a.href;
+    dlg.showModal();
+  });
+  document.getElementById("pclose").addEventListener("click",close);
+  dlg.addEventListener("click",e=>{if(e.target===dlg)close()});
+  dlg.addEventListener("close",()=>{box.innerHTML=""});
+}
+}
+</script>
+</body>
+</html>
