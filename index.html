@@ -399,9 +399,9 @@ const img=id=>TH[id]?`<img src="${TH[id]}" alt="" loading="lazy">`:"";
 const card=v=>`<a class="vc" href="${esc(v.u)}" aria-label="${esc(v.b+": "+v.t)}"><div class="scr">${img(v.id)}<span class="play"></span></div><div class="meta"><b>${esc(v.b)}</b><span class="fmtp">${esc(v.f)}</span></div><h4>${esc(v.t)}</h4></a>`;
 for(const el of document.querySelectorAll("img[data-th]")){const s=TH[el.dataset.th];if(s)el.src=s}
 const feat=[
- {b:"Robinhood",lg:"Logos/Robinhood.logo.png",k:"R",t:"5% ISA bonus",f:"Explainer",id:"qFKdss0T6mo",u:"https://www.youtube.com/shorts/qFKdss0T6mo"},
- {b:"eToro",lg:"Logos/Etoro.logo.webp",k:"eT",t:"Investing routine",f:"Day in the life",id:"7d75AyAYj7k",u:"https://www.youtube.com/shorts/7d75AyAYj7k"},
- {b:"Grok",lg:"Logos/grokbot.logo.webp",st:"transform:scale(1.17);background:#0d1b2a",k:"G",t:"AI food shop",f:"Experiment",id:"_bAiiNKZZcc",u:"https://www.youtube.com/shorts/_bAiiNKZZcc"},
+ {b:"Robinhood",lg:"Logos/Robinhood.logo.png",k:"R",t:"ISA bonus",f:"Explainer",id:"qFKdss0T6mo",u:"https://www.youtube.com/shorts/qFKdss0T6mo"},
+ {b:"eToro",lg:"Logos/Etoro.logo.webp",k:"eT",t:"Investing routine",f:"Breakdown",id:"7d75AyAYj7k",u:"https://www.youtube.com/shorts/7d75AyAYj7k"},
+ {b:"Grok",lg:"Logos/grokbot.logo.webp",st:"transform:scale(1.17);background:#0d1b2a",k:"G",t:"Using AI agents",f:"Experiment",id:"_bAiiNKZZcc",u:"https://www.youtube.com/shorts/_bAiiNKZZcc"},
  {b:"Bitcoin Collective",lg:"Logos/bitcoin_collective_logo.jpeg",k:"BC",t:"Member discounts",f:"Promo",id:"AOFt3gSNZGU",u:"https://www.youtube.com/shorts/AOFt3gSNZGU"},
  {b:"Neilson",lg:"Logos/Neilson.logo.png",st:"padding:8px 9px 10px",k:"N",t:"Skiing on a budget",f:"Travel review",id:"4LE6XmI70MU",u:"https://www.youtube.com/shorts/4LE6XmI70MU"},
  {b:"Bitcoin Amsterdam",st:"transform:scale(1.22)",lg:"Logos/Bitcoinconference.logo.png",k:"BA",t:"Conference coverage",f:"Event",soon:1},
