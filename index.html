@@ -222,7 +222,7 @@ nav ul a:hover{color:var(--pink)}
     <div>
       <span class="k">Example campaign</span>
       <h2>Plum: one brand, <span>three angles</span></h2>
-      <p class="lede">Same app, told three ways to reach as many people as possible.</p>
+      <p class="lede">Shorts for reach. Long-form for the people who want proof.</p>
       <div class="facts">
         <div><b>2</b><span>Short-form ads</span></div>
         <div><b>1</b><span>Long-form ISA review</span></div>
@@ -420,7 +420,7 @@ nav ul a:hover{background:var(--ink)!important;color:#fff!important}
 .camp .facts div{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:14px 18px 14px;border:1.5px solid rgba(255,255,255,.55);border-radius:16px;background:rgba(255,255,255,.08);flex:1 1 0;min-width:0;max-width:220px}
 .camp .facts b{font-size:34px!important;line-height:1;min-width:0;font-weight:700}
 .camp .facts span{font-size:14px;font-weight:500;line-height:1.25}
-</style>
+.camp .facts{display:none!important}.trio .frame{position:relative}.trio .tag{position:absolute;top:-11px;left:50%;transform:translateX(-50%);z-index:3;white-space:nowrap;background:var(--sun);color:var(--ink);font-size:12px;font-weight:700;padding:4px 11px;border-radius:99px;box-shadow:0 4px 10px -4px rgba(0,0,0,.35)}.trio{padding-top:12px;row-gap:30px!important}</style>
 <dialog class="player" id="player" aria-label="Video player">
   <div class="pbox" id="pbox"></div>
   <div class="pbar"><a id="plink" href="#">Watch on YouTube</a><button class="pclose" id="pclose" type="button">Close</button></div>
@@ -468,11 +468,11 @@ const fcard=v=>{
 };
 document.getElementById("frow").innerHTML=feat.map(fcard).join("");
 const trio=[
- {id:"oCBwqKL9fLc",t:"Automate your savings",f:"App demo",u:"https://www.youtube.com/shorts/oCBwqKL9fLc",w:0},
- {id:"Q8VdI9E6MhY",t:"Three easy money habits",f:"Talking head",u:"https://www.youtube.com/shorts/Q8VdI9E6MhY",w:0},
- {id:"5X_JlFkJLyw",t:"Lifetime ISA, worth it?",f:"Long-form review",u:"https://www.youtube.com/watch?v=5X_JlFkJLyw",w:1}
+ {id:"oCBwqKL9fLc",t:"Automate your savings",f:"App demo",u:"https://www.youtube.com/shorts/oCBwqKL9fLc",w:0,tg:"Short-form ad 1"},
+ {id:"Q8VdI9E6MhY",t:"Three easy money habits",f:"Talking head",u:"https://www.youtube.com/shorts/Q8VdI9E6MhY",w:0,tg:"Short-form ad 2"},
+ {id:"5X_JlFkJLyw",t:"Lifetime ISA, worth it?",f:"ISA deep dive",u:"https://www.youtube.com/watch?v=5X_JlFkJLyw",w:1,tg:"Long-form review"}
 ];
-document.getElementById("trio").innerHTML=trio.map(v=>`<a class="fp${v.w?" wide":""}" href="${esc(v.u)}" aria-label="${esc("Plum: "+v.t)}"><div class="frame"><div class="scr">${img(v.id)}<span class="play"></span></div></div><span class="f">${esc(v.f)}</span></a>`).join("");
+document.getElementById("trio").innerHTML=trio.map(v=>`<a class="fp${v.w?" wide":""}" href="${esc(v.u)}" aria-label="${esc("Plum: "+v.t)}"><div class="frame">${v.tg?`<span class="tag">${esc(v.tg)}</span>`:""}<div class="scr">${img(v.id)}<span class="play"></span></div></div><span class="f">${esc(v.f)}</span></a>`).join("");
 
 const ic={
  phone:'<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/>',
