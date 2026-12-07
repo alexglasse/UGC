@@ -468,9 +468,9 @@ const fcard=v=>{
 };
 document.getElementById("frow").innerHTML=feat.map(fcard).join("");
 const trio=[
- {id:"oCBwqKL9fLc",t:"Automate your savings",f:"App demo",u:"https://www.youtube.com/shorts/oCBwqKL9fLc",w:0,tg:"Short-form ad 1"},
- {id:"Q8VdI9E6MhY",t:"Three easy money habits",f:"Talking head",u:"https://www.youtube.com/shorts/Q8VdI9E6MhY",w:0,tg:"Short-form ad 2"},
- {id:"5X_JlFkJLyw",t:"Lifetime ISA, worth it?",f:"ISA deep dive",u:"https://www.youtube.com/watch?v=5X_JlFkJLyw",w:1,tg:"Long-form review"}
+ {id:"oCBwqKL9fLc",t:"Automate your savings",f:"App demo",u:"https://www.youtube.com/shorts/oCBwqKL9fLc",w:0,tg:"Short-form"},
+ {id:"Q8VdI9E6MhY",t:"Three easy money habits",f:"Talking head",u:"https://www.youtube.com/shorts/Q8VdI9E6MhY",w:0,tg:"Short-form"},
+ {id:"5X_JlFkJLyw",t:"Lifetime ISA, worth it?",f:"ISA deep dive",u:"https://www.youtube.com/watch?v=5X_JlFkJLyw",w:1,tg:"Long-form"}
 ];
 document.getElementById("trio").innerHTML=trio.map(v=>`<a class="fp${v.w?" wide":""}" href="${esc(v.u)}" aria-label="${esc("Plum: "+v.t)}"><div class="frame">${v.tg?`<span class="tag">${esc(v.tg)}</span>`:""}<div class="scr">${img(v.id)}<span class="play"></span></div></div><span class="f">${esc(v.f)}</span></a>`).join("");
 
