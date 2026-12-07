@@ -416,7 +416,11 @@ dialog.player::backdrop{background:rgba(5,10,20,.82)}
 nav ul{gap:4px!important}
 nav ul a{padding:8px 14px!important;border-radius:999px;transition:background .15s,color .15s}
 nav ul a:hover{background:var(--ink)!important;color:#fff!important}
-.brands li{display:flex;align-items:center;gap:8px}.brands img.bl{height:calc(var(--h)*1px);width:auto;display:block}@media(max-width:700px){.brands img.bl{height:calc(var(--h)*.8px)}}.brands ul{gap:clamp(56px,7vw,110px)!important;padding:0 clamp(28px,3.5vw,55px)!important}</style>
+.brands li{display:flex;align-items:center;gap:8px}.brands img.bl{height:calc(var(--h)*1px);width:auto;display:block}@media(max-width:700px){.brands img.bl{height:calc(var(--h)*.8px)}}.brands ul{gap:clamp(56px,7vw,110px)!important;padding:0 clamp(28px,3.5vw,55px)!important}.camp .facts{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.camp .facts div{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:14px 18px 14px;border:1.5px solid rgba(255,255,255,.55);border-radius:16px;background:rgba(255,255,255,.08);flex:1 1 0;min-width:0;max-width:220px}
+.camp .facts b{font-size:34px!important;line-height:1;min-width:0;font-weight:700}
+.camp .facts span{font-size:14px;font-weight:500;line-height:1.25}
+</style>
 <dialog class="player" id="player" aria-label="Video player">
   <div class="pbox" id="pbox"></div>
   <div class="pbar"><a id="plink" href="#">Watch on YouTube</a><button class="pclose" id="pclose" type="button">Close</button></div>
